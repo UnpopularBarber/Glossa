@@ -1,0 +1,15 @@
+# Αρχεία build
+bin/
+obj/
+publish/
+
+# Προσωπικά / παραγόμενα κατά την εκτέλεση
+settings.json
+*.log
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
